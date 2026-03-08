@@ -1,0 +1,8 @@
+{
+  "accuracy": 0.8295148677330335,
+  "macro_f1": 0.810768668691606,
+  "weighted_f1": 0.7864620181596262,
+  "latent_dim": 16,
+  "original_dim": 115,
+  "compression_ratio": 7.2
+}
